@@ -1,6 +1,6 @@
 ## Pricing
 
-Free plan with 1,000 enrichments plus 100 search records, no card. Paid plans from $29/mo.
+The first 1,000 enrichments and 100 search records are free, with no card. Paid plans from $29/mo.
 
 ## Links
 

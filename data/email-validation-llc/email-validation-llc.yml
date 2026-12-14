@@ -1,0 +1,12 @@
+name: "Email Validation LLC"
+description: "Email Validation LLC (email-validation.org) checks email addresses collected through forms before they are added to an opted-in mailing list or CRM. Each address is marked valid, invalid, catch-all, unknown or disposable, one at a time in a free browser checker, in bulk from a CSV, XLSX or TXT file, or through a REST API with webhooks and an MCP server. Checks use prepaid credits."
+source_url: "https://email-validation.org/"
+category: "Lead Capture"
+tags:
+  - "lead-capture"
+  - "email-verification"
+  - "api"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/email-validation.org.ico"
+markdown: "## Pricing\n\nOne-time credit packs from $22 for 10,000 checks, with no subscription. Unknown results are free. Up to 500 free credits on sign-up. The browser checker gives 5 free checks a day per network, with no account.\n\n## Links\n\n- Website: <https://email-validation.org/>\n- Free email checker: <https://email-validation.org/email-checker/>\n- Pricing: <https://email-validation.org/pricing/>\n- API docs: <https://email-validation.org/docs/>\n"
+updated_at: "2026-12-14 03:00"

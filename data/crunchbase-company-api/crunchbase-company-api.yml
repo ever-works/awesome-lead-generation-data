@@ -1,0 +1,13 @@
+name: "Crunchbase Company API"
+description: "Looks up companies on Crunchbase by URL, name or domain and returns funding rounds, investors, industries, HQ location, employee count, rank and status as JSON. Runs on Apify over REST or a remote MCP server for AI agents. It is an unofficial API, not a Crunchbase product."
+source_url: "https://alphaosint.com/sources/crunchbase-company-api/"
+category: "Data Enrichment APIs"
+tags:
+  - "data-enrichment-apis"
+  - "api"
+  - "company-data"
+  - "funding-data"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/alphaosint.com.ico"
+markdown: "## Pricing\n\nPaid. Pay per company on your own Apify account; Apify's free monthly credit covers light use.\n\n## Links\n\n- Website: <https://alphaosint.com/sources/crunchbase-company-api/>\n- API and current prices: <https://apify.com/johnvc/crunchbase-company-api>\n"
+updated_at: "2026-12-15 23:04"

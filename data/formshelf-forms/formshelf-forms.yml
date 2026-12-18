@@ -1,0 +1,11 @@
+name: "Formshelf for Google Forms"
+description: "Formshelf sends each new Google Forms response to a Notion database as its own page, a few seconds after it's submitted. Every answer goes into the Notion property you pick: text, numbers, select and multi-select, dates, checkboxes, emails, phone numbers, links and files. Uploads arrive as links to the files in Drive, dates keep your time zone, and when a respondent edits a response the same page is updated instead of duplicated. If Notion is down or your trial ends, responses wait in a queue and go out with one click."
+source_url: "https://addons.greatwork.company/forms-to-notion?ref=everworks"
+category: "B2B Contact Data"
+tags:
+  - "paid"
+  - "api"
+  - "lead-capture"
+icon_url: "https://icons.duckduckgo.com/ip3/addons.greatwork.company.ico"
+markdown: "## Overview\n\nFormshelf sends each new Google Forms response to a Notion database as its own page, a few seconds after it's submitted. Every answer goes into the Notion property you pick: text, numbers, select and multi-select, dates, checkboxes, emails, phone numbers, links and files. Uploads arrive as links to the files in Drive, dates keep your time zone, and when a respondent edits a response the same page is updated instead of duplicated. If Notion is down or your trial ends, responses wait in a queue and go out with one click.\n\n## Features\n\n- Each Google Forms response becomes a Notion page in seconds\n- Answers mapped to your own Notion properties, title always filled\n- File uploads linked on the page and in a Files property\n- Dates and times in your time zone, not UTC\n\n## Pricing\n\nPaid. Starts at $8/month.\n\n## Links\n\n- Website: <https://addons.greatwork.company/forms-to-notion?ref=everworks>\n"
+updated_at: "2026-12-18 12:55"

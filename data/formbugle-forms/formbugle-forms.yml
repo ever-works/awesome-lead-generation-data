@@ -1,0 +1,10 @@
+name: "Form Bugle for Google Forms"
+description: "Form Bugle posts every new Google Forms response to Slack, Discord, Microsoft Teams (Workflows), Google Chat or Telegram, plus webhooks for Zapier, Make, n8n Cloud, Pipedream, IFTTT and ntfy. Route by answer, choose which fields go to chat, and retry automatically when a service is down. Trial of 100 responses or 14 days, then $39 a year or $3.99 a month."
+source_url: "https://addons.greatwork.company/forms-chat-alerts?ref=everworks"
+category: "B2B Contact Data"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/addons.greatwork.company.ico"
+markdown: "## Overview\n\nForm Bugle posts every new Google Forms response to Slack, Discord, Microsoft Teams (Workflows), Google Chat or Telegram, plus webhooks for Zapier, Make, n8n Cloud, Pipedream, IFTTT and ntfy. Route by answer, choose which fields go to chat, and retry automatically when a service is down. Trial of 100 responses or 14 days, then $39 a year or $3.99 a month.\n\n## Features\n\n- Slack, Discord, Microsoft Teams (Workflows), Google Chat and Telegram in one add-on\n- Webhooks for Zapier, Make, n8n Cloud, Pipedream, IFTTT and ntfy, with clean JSON and optional HMAC-SHA256 signature\n- Unlimited forms and destinations per form, each with its own settings\n- Conditional routing by answer, combined with all or any\n\n## Pricing\n\nPaid. Starts at $3.99 a month.\n\n## Links\n\n- Website: <https://addons.greatwork.company/forms-chat-alerts?ref=everworks>\n"
+updated_at: "2026-12-19 12:31"

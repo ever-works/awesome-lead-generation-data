@@ -1,6 +1,6 @@
 ## Overview
 
-FirstSales is an AI cold email platform. Its AI agents build a lead list from the ideal customer profile, or work from the user's own list, check each address, write a personal email for each prospect and follow up until a reply; a template mode sends the user's own sequences instead. Every plan has unlimited mailboxes, with a 21-day warm-up and sending rotated across mailboxes. A CLI, a REST API and a read-only MCP server are available for agents.
+FirstSales is an AI cold email platform. Its AI agents build a lead list from the ideal customer profile, or work from the user's own list, check each address, write a personal email for each prospect and follow up until a reply; a template mode sends the user's own sequences instead. Every plan has unlimited mailboxes, with a 21-day warm-up and sending rotated across mailboxes. A CLI, a REST API and a read-only MCP server are available for agents. Signals turns people who comment on or like LinkedIn posts about chosen topics into leads.
 
 ## Pricing
 

@@ -1,6 +1,6 @@
 name: "Maestro Lead Audit"
 description: "Check which LinkedIn Lead Gen Form responses reached Salesforce. This Python tool compares local CSV exports and flags missing receipts, repeat attempts and responses with multiple person IDs."
-source_url: "https://maestrogtm.com/salesforce-linkedin-ads-integration/"
+source_url: "https://github.com/timkeeeeeen/maestro-lead-audit"
 category: "Open Source"
 tags: 
   - open-source

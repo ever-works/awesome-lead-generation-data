@@ -1,0 +1,12 @@
+name: "Maestro Lead Audit"
+description: "Check which LinkedIn Lead Gen Form responses reached Salesforce. This Python tool compares local CSV exports and flags missing receipts, repeat attempts and responses with multiple person IDs."
+source_url: "https://maestrogtm.com/salesforce-linkedin-ads-integration/"
+category: "Open Source"
+tags: 
+  - open-source
+  - python
+  - lead-capture
+  - free-plan
+icon_url: "https://maestrogtm.com/assets/maestro-icon.svg"
+markdown: "## Overview\n\nA connector can time out after Salesforce saves a lead. Before retrying, match each LinkedIn response ID to the Salesforce Lead or Contact ID in the delivery log.\n\nThe included example shows four delivery attempts for three submissions from two people. One submission was attempted twice. The other two came from the same person and correctly share one Salesforce record.\n\nThe tool reads local CSV files and reports row numbers for review. It requires Python 3.9 or later and makes no changes to either system.\n\n## Pricing\n\nFree and open source under the MIT license.\n\n## Links\n\n- [LinkedIn to Salesforce delivery guide](https://maestrogtm.com/salesforce-linkedin-ads-integration/)\n- [Source code and sample files](https://github.com/timkeeeeeen/maestro-lead-audit#try-the-example)\n"
+updated_at: "2026-12-23 09:08"

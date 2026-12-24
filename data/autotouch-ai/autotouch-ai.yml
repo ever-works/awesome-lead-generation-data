@@ -1,5 +1,5 @@
 name: "Autotouch AI"
-description: "B2B prospecting and sales engagement platform with AI Research Tables, 5-provider verified work email and mobile waterfall enrichment, Chrome extension, 2-way Attio and HubSpot sync, and multichannel outbound sequences."
+description: "B2B prospecting and sales engagement platform. Research Tables build and research lists of people and companies, and a 5-provider waterfall looks up work emails and mobile numbers. Sequences combine email, calls and LinkedIn, and the user chooses which steps send on their own and which wait for approval. Attio and HubSpot sync is an add-on on the Growth plan."
 source_url: "https://www.autotouch.ai/"
 category: "B2B Contact Data"
 tags:
@@ -10,4 +10,5 @@ tags:
   - "email-verification"
   - "chrome-extension"
 icon_url: "https://icons.duckduckgo.com/ip3/autotouch.ai.ico"
-markdown: "## Pricing\n\nPaid plans with 50 free trial credits and a live interactive demo. Starter is $299/mo (1 seat, 5,000 credits), Growth starts at $599/mo (2 seats, 12,000 credits), and Enterprise is custom.\n\n## Links\n\n- Website: <https://www.autotouch.ai/>\n- Documentation: <https://www.autotouch.ai/docs>\n- Chrome Extension: <https://chromewebstore.google.com/detail/autotouch/mdlhhegpockemnjpbpbllimlgddplcle>\n- GitHub & MCP Server: <https://github.com/Autotouch-AI/autotouch-mcp>\n"
+markdown: "## Pricing\n\nPaid, with 50 free credits to try it and an interactive demo. Starter is $299 a month (1 seat, 5,000 credits), Growth starts at $599 a month (2 seats, 12,000 credits), and Enterprise is custom. The Attio and HubSpot integrations are an add-on on Growth and included in Enterprise.\n\n## Links\n\n- Website: <https://www.autotouch.ai/>\n- Pricing: <https://www.autotouch.ai/pricing>\n- Documentation: <https://www.autotouch.ai/docs>\n- Chrome extension: <https://chromewebstore.google.com/detail/autotouch/mdlhhegpockemnjpbpbllimlgddplcle>\n- MCP server documentation: <https://github.com/Autotouch-AI/autotouch-mcp>\n"
+updated_at: "2026-12-24 08:50"

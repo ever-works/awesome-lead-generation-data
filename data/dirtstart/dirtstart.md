@@ -1,18 +1,22 @@
 ## Overview
 
-Dirtstart is a daily list of new construction sites of an acre or more, sold by state to companies that serve active jobsites: SWPPP inspection and erosion control, portable toilets and roll-offs, temporary fence, jobsite cameras and equipment rental. Each site comes with the contact named for the job, with title, email and phone, plus address, county, acres, project type and planned start and end dates, usually one to three weeks before work starts. Plans from $49/month by state.
+Dirtstart collects new construction sites from public stormwater permit filings and sells them by state to companies that serve active jobsites: SWPPP inspection and erosion control, portable toilets and roll-offs, temporary fence, jobsite cameras and equipment rental. It covers California, Utah, Illinois, New Mexico, Massachusetts, South Dakota and New Hampshire.
 
 ## Features
 
-- New construction sites of an acre or more in your states, every morning around 6am Central
-- Email with a CSV for Excel, Google Sheets or your CRM
-- The contact named for the job, with title, email and phone
-- Site address, county, acres disturbed and project type
+- Contact named on the filing, with title, email and phone
+- Site address, county, acres disturbed, project type and planned start and end dates
+- Filters by county, acres, project type and contact title
+- Email with a CSV, plus a dashboard
+
+## Good to know
+
+Rows are shown as filed and are not verified. Many of the numbers are cell phones, and the terms leave compliance with CAN-SPAM, TCPA and do-not-call rules to the buyer.
 
 ## Pricing
 
-Paid. Starts at $49/month.
+Paid. Weekly email for one state $49/month; daily list $99/month for one state, $199/month for three and $299/month for all. A 7-day trial costs $19 and renews as the one-state plan unless cancelled.
 
 ## Links
 
-- Website: <https://dirtstart.com/?ref=everworks>
+- Website: <https://dirtstart.com/>

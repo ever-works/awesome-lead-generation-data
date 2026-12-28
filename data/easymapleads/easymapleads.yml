@@ -1,0 +1,13 @@
+name: "EasyMapLeads"
+description: "Google Maps business data for local B2B prospecting: run a live search by keyword and city or buy a ready dataset by niche and region, then export CSV or JSON with phone, website, address, rating and email addresses found on each business website. One-time credit packs from $9."
+source_url: "https://easymapleads.com/"
+category: "B2B Contact Data"
+tags:
+  - "b2b-contact-data"
+  - "web-scraping"
+  - "data-collection"
+  - "api"
+  - "paid"
+icon_url: "https://easymapleads.com/static/images/apple-touch-icon.png"
+markdown: "## Overview\n\nEasyMapLeads collects local business listings from Google Maps for any keyword and city and adds the email addresses and social profiles each business publishes on its own website. It also sells ready datasets for 20 local niches, such as dentists, plumbers, roofers and accountants, in the United States, Canada, the United Kingdom and Australia.\n\n## Features\n\n- Live Google Maps search by keyword and city\n- Filters for businesses with or without a website, with a phone, by rating and by number of reviews\n- Fields: name, phone, website, address, category, rating, reviews, opening hours, coordinates and social profiles\n- Export to UTF-8 CSV that opens correctly in Excel, or JSON\n- REST API on the Pro pack\n- Free tools: lead count estimator with a masked preview and a finder for businesses that have no website\n\n## Pricing\n\n50 free credits on signup, no card. Credit packs are one-time payments: Starter $9 for 1,500 credits, Growth $29 for 6,000 and Pro $79 for 20,000. A credit is used only for a business that comes with an email address from its website; rows with only a phone or social links are free. Credits never expire, and unused credits can be refunded within 7 days. Ready datasets are priced per list.\n\n## Links\n\n- Website: <https://easymapleads.com/>\n- Pricing: <https://easymapleads.com/pricing/>\n- Ready datasets: <https://easymapleads.com/marketplace/>\n"
+updated_at: "2026-12-28 12:03"

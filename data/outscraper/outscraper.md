@@ -23,6 +23,6 @@ An Outscraper account is required. Services are pay-as-you-go, and many have a f
 ## Links
 
 - Website: <https://outscraper.com/>
-- MCP server source: <https://github.com/outscraper/outscraper-mcp-server>
+- Node.js bridge for the hosted MCP server (source): <https://github.com/outscraper/outscraper-mcp-server>
 - Setup guide: <https://mcp.outscraper.com/>
 - Pricing: <https://outscraper.com/pricing/>

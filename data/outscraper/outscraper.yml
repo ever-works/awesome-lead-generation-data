@@ -34,7 +34,7 @@ markdown: |-
   ## Links
 
   - Website: <https://outscraper.com/>
-  - MCP server source: <https://github.com/outscraper/outscraper-mcp-server>
+  - Node.js bridge for the hosted MCP server (source): <https://github.com/outscraper/outscraper-mcp-server>
   - Setup guide: <https://mcp.outscraper.com/>
   - Pricing: <https://outscraper.com/pricing/>
-updated_at: 2026-12-29 10:50
+updated_at: "2026-12-30 08:12"

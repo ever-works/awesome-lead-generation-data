@@ -1,0 +1,11 @@
+name: "Firmaradar"
+description: "Danish company lookup by name or CVR number, with annual accounts, filtered lead lists and monitoring of company changes. A REST API returns the same data. The website is in Danish."
+source_url: "https://firmaradar.dk/"
+category: "Data Enrichment APIs"
+tags:
+  - "data-enrichment-apis"
+  - "api"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/firmaradar.dk.ico"
+markdown: "## Overview\n\nFirmaradar looks up Danish companies by name, CVR number, production unit number or phone number, using data from the official CVR register. A sales team can check which legal entity a prospect belongs to, read its accounts and follow changes.\n\n## Features\n\n- Company records with production units and up to six years of accounts through the REST API (key required)\n- Lead lists filtered by industry, municipality, size and accounts, with CSV and Excel export\n- Change alerts for followed companies by email or webhook\n- Marks companies that are protected against direct marketing\n\n## Pricing\n\nFree account with 10 followed companies and 2 lead lists. Radar Pro costs 149 DKK a month before VAT, for 1,000 followed companies and 50 lead lists.\n\n## Links\n\n- Website: <https://firmaradar.dk/>\n- API documentation: <https://firmaradar.dk/api-docs>\n- Plans: <https://firmaradar.dk/plans>\n\nMade by Grumsen Development ApS.\n"
+updated_at: "2026-12-30 08:12"

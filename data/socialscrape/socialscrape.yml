@@ -1,0 +1,12 @@
+"name": "SocialScrape"
+"description": "SocialScrape is an API that returns social media profiles, posts, comments, search results, ad libraries and transcripts from 29 platforms in one JSON format."
+"source_url": "https://socialscrape.dev"
+"category": "Data Enrichment APIs"
+"tags":
+- "data-enrichment-apis"
+- "api"
+- "paid"
+- "developer-tools"
+"icon_url": "https://socialscrape.dev/apple-touch-icon.png"
+"markdown": "## Overview\n\n[SocialScrape](https://socialscrape.dev) is an API for social media data. It returns profiles, posts, comments, search results, ad libraries and video transcripts from 29 platforms, including LinkedIn, X, Instagram, TikTok, YouTube, Facebook and Reddit, in one JSON format.\n\n## Features\n\n- The same profile and post shapes across platforms\n- REST API, hosted MCP server, and Python and Node clients\n- Failed calls are free\n\n## Pricing\n\nPaid: 100 free credits at sign-up without a card, then one-off packs from $13 for 1,000 credits.\n\n## Links\n\n- Website: <https://socialscrape.dev>\n- Documentation: <https://socialscrape.dev/docs>\n"
+"updated_at": "2026-12-30 12:00"
